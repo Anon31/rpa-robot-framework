@@ -1,0 +1,16 @@
+# Environnement virtuel Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Rapports et sorties Robot Framework
+results/
+log.html
+report.html
+output.xml
+xunit.xml
+
+# Divers
+.DS_Store
+*.swp
